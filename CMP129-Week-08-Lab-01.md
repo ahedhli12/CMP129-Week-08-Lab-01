@@ -103,7 +103,7 @@ Submission
 Students must push:
 
 SimpleExceptionDemo.java
-Lab-01/AI-Use-Report.md
+AI-Use-Report.md
 
 Suggested commit message:
 
